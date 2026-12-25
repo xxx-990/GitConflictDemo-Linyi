@@ -16,12 +16,12 @@
         android:textSize="20sp"
         android:textStyle="bold" />
 
-    <!-- Both buttons start with the same colour -->
+    <!-- Resolved colour conflict: Student 1 red on the first button, Student 2 green on the second. -->
     <Button
         android:id="@+id/btn_first"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:backgroundTint="#4CAF50"
+        android:backgroundTint="#F44336"
         android:text="@string/button_one" />
 
     <Button
